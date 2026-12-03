@@ -56,17 +56,30 @@ struct SettingsSheet: View {
 
                 Section(L10n.string("settings.storage")) {
                     HStack(alignment: .top, spacing: 12) {
+                        #if os(macOS)
+                        Image(systemName: "laptopcomputer")
+                            .font(.title2)
+                            .foregroundStyle(AppPalette.accent)
+                            .frame(width: 28)
+                        #else
                         Image(systemName: "iphone.gen3")
                             .font(.title2)
                             .foregroundStyle(AppPalette.accent)
                             .frame(width: 28)
+                        #endif
 
                         VStack(alignment: .leading, spacing: 4) {
                             Text(L10n.string("settings.local_only_title"))
                                 .font(.subheadline.weight(.semibold))
+                            #if os(macOS)
+                            Text(L10n.string("settings.mac.local_only_body"))
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                            #else
                             Text(L10n.string("settings.local_only_body"))
                                 .font(.caption)
                                 .foregroundStyle(.secondary)
+                            #endif
                         }
                     }
                     .padding(.vertical, 4)
@@ -111,8 +124,9 @@ struct SettingsSheet: View {
                     }
                 }
             }
+            .formStyle(.grouped)
             .navigationTitle(L10n.string("settings.title"))
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationBarTitle()
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
                     Button(L10n.string("action.done")) {

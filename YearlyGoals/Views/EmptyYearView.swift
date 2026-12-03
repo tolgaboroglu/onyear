@@ -62,11 +62,19 @@ struct EmptyYearView: View {
                     .font(.title3.weight(.bold))
                     .multilineTextAlignment(.center)
 
+                #if os(macOS)
+                Text(L10n.string("empty.mac.subtitle"))
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.center)
+                    .padding(.horizontal, 16)
+                #else
                 Text(L10n.string("empty.subtitle"))
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, 16)
+                #endif
             }
 
             Button(action: onAddCustom) {
@@ -120,7 +128,7 @@ struct EmptyYearView: View {
                         .padding(12)
                         .background(
                             RoundedRectangle(cornerRadius: 14, style: .continuous)
-                                .fill(Color(.secondarySystemGroupedBackground))
+                                .fill(AppPalette.cardBackground)
                         )
                     }
                     .buttonStyle(.plain)

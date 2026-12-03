@@ -3,152 +3,449 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Onyear — Gizlilik Politikası & Destek / Privacy Policy & Support</title>
+  <title>Onyear — Sade Yıllık Hedefler / Simple Yearly Goals</title>
+  <meta name="description" content="2027 ve her yıl için hesapsız, %100 cihaz içi, sade iOS ve macOS yıllık hedefler uygulaması.">
   <style>
     :root {
-      --bg: #f4f6fb;
-      --card: #ffffff;
-      --ink: #111827;
-      --muted: #5b6474;
+      --bg: #f3f6fc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #526077;
       --accent: #2b50d8;
-      --line: #e5e9f2;
+      --accent-dark: #10205c;
+      --line: #e2e8f4;
+      --pill: rgba(43, 80, 216, 0.10);
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #0b0e17;
-        --card: #141926;
-        --ink: #f3f5fa;
-        --muted: #9aa5ba;
+        --bg: #070a12;
+        --surface: #111624;
+        --ink: #f3f6fc;
+        --muted: #98a4bc;
         --accent: #5277ff;
-        --line: #232b3e;
+        --accent-dark: #1b2f7a;
+        --line: #1f273b;
+        --pill: rgba(82, 119, 255, 0.16);
       }
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--ink);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
-    main {
-      max-width: 720px;
+    .wrap {
+      max-width: 960px;
       margin: 0 auto;
-      padding: 40px 20px 72px;
+      padding: 24px 20px 80px;
     }
     header {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 28px;
-      gap: 12px;
+      gap: 16px;
+      padding: 8px 0 36px;
     }
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      font-weight: 700;
+      gap: 4px;
+      font-weight: 800;
       font-size: 24px;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.03em;
+      text-decoration: none;
+      color: var(--ink);
     }
-    .ring {
-      width: 24px;
-      height: 24px;
+    .o-ring {
+      width: 22px;
+      height: 22px;
       border-radius: 50%;
-      border: 4px solid var(--accent);
-      border-top-color: rgba(43, 80, 216, 0.25);
+      background: conic-gradient(from 0deg, #98bbfc 0%, #2b50d8 48%, #0f1c54 78%, rgba(43,80,216,0.16) 78% 100%);
+      -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 4.5px), #000 calc(100% - 4px));
+      mask: radial-gradient(farthest-side, transparent calc(100% - 4.5px), #000 calc(100% - 4px));
+      display: inline-block;
+      transform: translateY(1px);
     }
-    .lang-links {
+    nav {
       display: flex;
-      gap: 12px;
+      align-items: center;
+      gap: 16px;
       font-size: 14px;
     }
-    .lang-links a {
-      color: var(--accent);
+    nav a {
+      color: var(--muted);
       text-decoration: none;
       font-weight: 600;
     }
-    section {
-      background: var(--card);
+    nav a:hover { color: var(--accent); }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--surface);
       border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 26px 24px;
-      margin-bottom: 20px;
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
     }
-    h1 {
-      font-size: 22px;
+    .lang-toggle button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-toggle button.active {
+      background: var(--accent);
+      color: #fff;
+    }
+    .hero {
+      background: linear-gradient(145deg, #213ec2 0%, #0d1847 100%);
+      color: #fff;
+      border-radius: 30px;
+      padding: 52px 44px;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 32px;
+      align-items: center;
+      box-shadow: 0 24px 60px rgba(17, 34, 102, 0.22);
+      margin-bottom: 32px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: rgba(255,255,255,0.16);
+      padding: 6px 13px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 46px);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin: 0 0 14px;
+    }
+    .hero p {
+      font-size: 17px;
+      color: rgba(255,255,255,0.84);
+      margin: 0 0 26px;
+      max-width: 480px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: #fff;
+      color: #0f1c54;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 13px 22px;
+      border-radius: 14px;
+      text-decoration: none;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.18);
+    }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.14);
+      color: #fff;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 13px 18px;
+      border-radius: 14px;
+      text-decoration: none;
+    }
+    .ring-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .big-ring {
+      width: 210px;
+      height: 210px;
+      border-radius: 50%;
+      position: relative;
+      display: grid;
+      place-items: center;
+      background: conic-gradient(from 0deg, #9fc1ff 0%, #5c84ff 40%, #ffffff 78%, rgba(255,255,255,0.16) 78% 100%);
+      -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 22px), #000 calc(100% - 21px));
+      mask: radial-gradient(farthest-side, transparent calc(100% - 22px), #000 calc(100% - 21px));
+    }
+    .ring-center {
+      position: relative;
+      display: grid;
+      place-items: center;
+      width: 210px;
+      height: 210px;
+    }
+    .ring-label {
+      position: absolute;
+      text-align: center;
+    }
+    .ring-label strong {
+      display: block;
+      font-size: 40px;
+      line-height: 1;
+      letter-spacing: -0.03em;
+    }
+    .ring-label span {
+      font-size: 13px;
+      opacity: 0.78;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 24px;
+    }
+    .card .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--pill);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 18px;
+      letter-spacing: -0.01em;
+    }
+    .card p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+    section.legal {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 28px 26px;
+      margin-bottom: 18px;
+    }
+    section.legal h2 {
+      font-size: 20px;
       margin: 0 0 6px;
     }
-    h2 {
-      font-size: 16px;
-      margin: 20px 0 6px;
+    section.legal h3 {
+      font-size: 15.5px;
+      margin: 18px 0 6px;
     }
-    p, li {
+    section.legal p {
       color: var(--muted);
-      font-size: 15px;
+      font-size: 14.5px;
+      margin: 0 0 10px;
     }
     .updated {
       font-size: 13px;
       color: var(--muted);
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
     a { color: var(--accent); }
     footer {
       text-align: center;
       color: var(--muted);
       font-size: 13px;
-      margin-top: 28px;
+      margin-top: 32px;
+    }
+    [data-lang-block="en"] { display: none; }
+    body.en [data-lang-block="tr"] { display: none; }
+    body.en [data-lang-block="en"] { display: block; }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; padding: 34px 24px; text-align: center; }
+      .hero p { margin-left: auto; margin-right: auto; }
+      .cta-row { justify-content: center; }
+      .grid { grid-template-columns: 1fr; }
+      nav a.hide-sm { display: none; }
     }
   </style>
 </head>
 <body>
-  <main>
+  <div class="wrap">
     <header>
-      <div class="brand"><span class="ring"></span>Onyear</div>
-      <nav class="lang-links">
-        <a href="#tr">Türkçe</a>
-        <a href="#en">English</a>
+      <a class="brand" href="#"><span class="o-ring"></span>nyear</a>
+      <nav>
+        <a class="hide-sm" href="#tr">Gizlilik &amp; Destek</a>
+        <a class="hide-sm" href="#en">Privacy</a>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button id="btn-tr" class="active" type="button">TR</button>
+          <button id="btn-en" type="button">EN</button>
+        </div>
       </nav>
     </header>
 
-    <section id="tr">
-      <h1>Gizlilik Politikası &amp; Destek</h1>
+    <!-- TURKISH HERO & FEATURES -->
+    <div data-lang-block="tr">
+      <div class="hero">
+        <div>
+          <span class="badge">2027 · iPhone, iPad &amp; Mac · Ücretsiz</span>
+          <h1>Her yıl için sade hedefler.</h1>
+          <p>2027 ve sonraki her yıl için hedeflerini karmaşadan uzak şekilde takip et. Giriş yok, sunucu yok — hedeflerin tamamlandıkça Onyear halkası dolarak koyulaşır.</p>
+          <div class="cta-row">
+            <a class="btn-primary" href="https://apps.apple.com/app/id6841971948" target="_blank" rel="noopener">App Store'dan Ücretsiz İndir</a>
+            <a class="btn-secondary" href="https://github.com/tolgaboroglu/onyear" target="_blank" rel="noopener">GitHub (Açık Kaynak)</a>
+          </div>
+        </div>
+        <div class="ring-stage">
+          <div class="ring-center">
+            <div class="big-ring"></div>
+            <div class="ring-label">
+              <strong>2027</strong>
+              <span>78% tamamlandı</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <span class="tag">Canlı Halka</span>
+          <h3>Tamamlandıkça koyulaşan Onyear halkası</h3>
+          <p>Tek seferlik veya sayısal hedeflerinde ilerledikçe yılın genel ilerleme halkası saat yönünde dolar ve rengi derinleşir.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Esnek Takip</span>
+          <h3>Tek tıkla ya da sayarak</h3>
+          <p>12 kitap oku, 100 antrenman tamamla veya yeni bir beceri öğren — kart üzerindeki + / - düğmeleriyle saniyeler içinde güncelle.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Akıllı Hatırlatıcılar</span>
+          <h3>Belirli tarih, saatlik, günlük, haftalık veya aylık</h3>
+          <p>Sadece istediğin hedeflere yerel bildirim kur. Hedef tamamlandığında veya silindiğinde bildirimi otomatik iptal edilir.</p>
+        </div>
+        <div class="card">
+          <span class="tag">%100 Cihaz İçi</span>
+          <h3>Giriş yok, hesap yok, reklam yok</h3>
+          <p>Tüm verilerin yalnızca kendi iPhone, iPad veya Mac'inde saklanır. İstediğin zaman tek dokunuşla JSON olarak dışa/içe aktar.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ENGLISH HERO & FEATURES -->
+    <div data-lang-block="en">
+      <div class="hero">
+        <div>
+          <span class="badge">2027 · iPhone, iPad &amp; Mac · Free</span>
+          <h1>Simple goals for every year.</h1>
+          <p>Track your goals for 2027 and every year ahead without daily to-do clutter. Zero accounts, zero cloud — watch the Onyear ring fill and deepen as you progress.</p>
+          <div class="cta-row">
+            <a class="btn-primary" href="https://apps.apple.com/app/id6841971948" target="_blank" rel="noopener">Download Free on App Store</a>
+            <a class="btn-secondary" href="https://github.com/tolgaboroglu/onyear" target="_blank" rel="noopener">GitHub (Open Source)</a>
+          </div>
+        </div>
+        <div class="ring-stage">
+          <div class="ring-center">
+            <div class="big-ring"></div>
+            <div class="ring-label">
+              <strong>2027</strong>
+              <span>78% complete</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <span class="tag">Live Ring</span>
+          <h3>The Onyear ring deepens as you go</h3>
+          <p>As you complete one-time or measurable goals, the signature O ring fills clockwise and deepens in tone across the year.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Flexible Tracking</span>
+          <h3>Check off or count up</h3>
+          <p>Track milestones with one tap, or count progress toward targets like reading 12 books or completing 100 workouts with inline + / - controls.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Local Reminders</span>
+          <h3>One-time, hourly, daily, weekly, or monthly</h3>
+          <p>Optionally schedule local reminders per goal. Notifications automatically clear as soon as a goal is completed or deleted.</p>
+        </div>
+        <div class="card">
+          <span class="tag">100% On-Device</span>
+          <h3>No account, no cloud, no ads</h3>
+          <p>All goals stay privately on your iPhone, iPad, or Mac. Export or import local JSON backups whenever you want.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRIVACY POLICY & SUPPORT (BOTH ALWAYS VISIBLE FOR APP STORE REVIEWERS) -->
+    <section id="tr" class="legal">
+      <h2>Gizlilik Politikası &amp; Destek (Türkçe)</h2>
       <p class="updated">Son güncelleme: Aralık 2026</p>
 
-      <h2>Veri Toplama</h2>
+      <h3>Veri Toplama</h3>
       <p>Onyear hiçbir kişisel veriyi toplamaz, saklamaz, paylaşmaz veya üçüncü taraflara aktarmaz. Uygulama içerisinde hesap oluşturma, oturum açma, analitik, reklam veya izleme aracı bulunmaz.</p>
 
-      <h2>Cihaz İçi Depolama</h2>
-      <p>Eklediğiniz tüm yıllık hedefler, ilerleme kayıtları, hatırlatıcı ayarları ve uygulama tercihleri yalnızca kendi iPhone cihazınızda yerel olarak saklanır. Dilerseniz Ayarlar menüsünden verilerinizi JSON dosyası olarak dışa aktarabilir veya geri yükleyebilirsiniz.</p>
+      <h3>Cihaz İçi Depolama</h3>
+      <p>Eklediğiniz tüm yıllık hedefler, ilerleme kayıtları, hatırlatıcı ayarları ve uygulama tercihleri yalnızca kendi cihazınızda (iPhone, iPad veya Mac) yerel olarak saklanır. Dilerseniz Ayarlar menüsünden verilerinizi JSON dosyası olarak dışa aktarabilir veya geri yükleyebilirsiniz.</p>
 
-      <h2>Bildirimler</h2>
-      <p>Hatırlatıcı özelliğini isteğe bağlı olarak açtığınızda bildirimler yalnızca cihaz üzerinde yerel bildirim (iOS UserNotifications) olarak planlanır ve hiçbir sunucuya gönderilmez.</p>
+      <h3>Bildirimler</h3>
+      <p>Hatırlatıcı özelliğini isteğe bağlı olarak açtığınızda bildirimler yalnızca cihaz üzerinde yerel bildirim (Apple UserNotifications) olarak planlanır ve hiçbir sunucuya gönderilmez.</p>
 
-      <h2>Destek &amp; İletişim</h2>
-      <p>Onyear hakkında soru, öneri veya destek talepleriniz için bizimle iletişime geçebilirsiniz:<br>
+      <h3>Destek &amp; İletişim</h3>
+      <p>Onyear hakkında soru, öneri veya destek talepleriniz için:<br>
       E-posta: <a href="mailto:tolgaboroglu@icloud.com">tolgaboroglu@icloud.com</a></p>
     </section>
 
-    <section id="en">
-      <h1>Privacy Policy &amp; Support</h1>
+    <section id="en" class="legal">
+      <h2>Privacy Policy &amp; Support (English)</h2>
       <p class="updated">Last updated: December 2026</p>
 
-      <h2>Data Collection</h2>
+      <h3>Data Collection</h3>
       <p>Onyear does not collect, store, sell, or share any personal data. The app requires no account or sign-in and includes no analytics, advertising, or third-party tracking SDKs.</p>
 
-      <h2>On-Device Storage</h2>
-      <p>All yearly goals, progress values, reminder schedules, and appearance/language preferences are stored locally on your iPhone. You may optionally export or import your data as a local JSON backup from Settings.</p>
+      <h3>On-Device Storage</h3>
+      <p>All yearly goals, progress values, reminder schedules, and appearance/language preferences are stored locally on your device (iPhone, iPad, or Mac). You may optionally export or import your data as a local JSON backup from Settings.</p>
 
-      <h2>Local Notifications</h2>
+      <h3>Local Notifications</h3>
       <p>If you choose to enable reminders on a goal, notifications are scheduled locally on your device using Apple's UserNotifications framework without contacting any external server.</p>
 
-      <h2>Support &amp; Contact</h2>
-      <p>For questions, feedback, or support requests regarding Onyear, please contact:<br>
+      <h3>Support &amp; Contact</h3>
+      <p>For questions, feedback, or support requests regarding Onyear:<br>
       Email: <a href="mailto:tolgaboroglu@icloud.com">tolgaboroglu@icloud.com</a></p>
     </section>
 
     <footer>© 2026 Tolga Boroglu — Onyear</footer>
-  </main>
+  </div>
+
+  <script>
+    const btnTr = document.getElementById('btn-tr');
+    const btnEn = document.getElementById('btn-en');
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      btnTr.classList.toggle('active', lang === 'tr');
+      btnEn.classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang;
+    }
+    btnTr.addEventListener('click', () => setLang('tr'));
+    btnEn.addEventListener('click', () => setLang('en'));
+    if (location.hash === '#en' || (!location.hash && !navigator.language.toLowerCase().startsWith('tr'))) {
+      setLang('en');
+    }
+  </script>
 </body>
 </html>

@@ -204,7 +204,7 @@ struct YearPickerSheet: View {
                 }
             }
             .navigationTitle(L10n.string("year_picker.title"))
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationBarTitle()
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
                     Button(L10n.string("action.done")) {

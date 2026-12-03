@@ -83,7 +83,7 @@ struct GoalRowCard: View {
                             .foregroundStyle(.secondary)
                             .padding(.horizontal, 8)
                             .padding(.vertical, 4)
-                            .background(Color(.tertiarySystemFill), in: Capsule())
+                            .background(AppPalette.subtleFill, in: Capsule())
                             .lineLimit(1)
                     }
 
@@ -128,7 +128,7 @@ struct GoalRowCard: View {
                         Image(systemName: "minus")
                             .font(.caption.weight(.bold))
                             .frame(width: 28, height: 26)
-                            .background(Color(.tertiarySystemFill), in: RoundedRectangle(cornerRadius: 8, style: .continuous))
+                            .background(AppPalette.subtleFill, in: RoundedRectangle(cornerRadius: 8, style: .continuous))
                     }
                     .buttonStyle(.plain)
                     .disabled(goal.currentValue <= 0)

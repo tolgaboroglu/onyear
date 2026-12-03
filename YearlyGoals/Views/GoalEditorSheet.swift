@@ -1,5 +1,4 @@
 import SwiftUI
-import UIKit
 import UserNotifications
 
 struct GoalEditorDraft {
@@ -98,15 +97,22 @@ struct GoalEditorSheet: View {
         NavigationStack {
             Form {
                 Section {
-                    TextField(L10n.string("editor.title_placeholder"), text: $title)
-                        .focused($titleFocused)
-                        .submitLabel(.done)
+                    TextField(
+                        "",
+                        text: $title,
+                        prompt: Text(L10n.string("editor.title_placeholder"))
+                    )
+                    .labelsHidden()
+                    .focused($titleFocused)
+                    .submitLabel(.done)
 
                     TextField(
-                        L10n.string("editor.notes_placeholder"),
+                        "",
                         text: $notes,
+                        prompt: Text(L10n.string("editor.notes_placeholder")),
                         axis: .vertical
                     )
+                    .labelsHidden()
                     .lineLimit(2...5)
                 }
 
@@ -148,7 +154,12 @@ struct GoalEditorSheet: View {
                             }
                         }
 
-                        TextField(L10n.string("editor.unit_placeholder"), text: $unit)
+                        TextField(
+                            "",
+                            text: $unit,
+                            prompt: Text(L10n.string("editor.unit_placeholder"))
+                        )
+                        .labelsHidden()
                     }
                 }
 
@@ -186,9 +197,7 @@ struct GoalEditorSheet: View {
                                     .foregroundStyle(.orange)
 
                                 Button(L10n.string("reminder.open_settings")) {
-                                    if let url = URL(string: UIApplication.openSettingsURLString) {
-                                        UIApplication.shared.open(url)
-                                    }
+                                    PlatformActions.openNotificationSettings()
                                 }
                                 .font(.caption.weight(.semibold))
                             }
@@ -256,12 +265,13 @@ struct GoalEditorSheet: View {
                     }
                 }
             }
+            .formStyle(.grouped)
             .navigationTitle(
                 editingGoal == nil
                     ? L10n.string("editor.new_title")
                     : L10n.string("editor.edit_title")
             )
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationBarTitle()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button(L10n.string("action.cancel")) {

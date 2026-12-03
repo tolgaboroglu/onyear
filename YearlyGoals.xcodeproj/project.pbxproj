@@ -29,6 +29,28 @@
 		B00000200000000000000001 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000200000000000000001 /* OnboardingView.swift */; };
 		B00000210000000000000001 /* GoalReminderRepeat.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000210000000000000001 /* GoalReminderRepeat.swift */; };
 		B00000220000000000000001 /* ReminderManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000220000000000000001 /* ReminderManager.swift */; };
+		M00000010000000000000001 /* YearlyGoalsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000001 /* YearlyGoalsApp.swift */; };
+		M00000020000000000000001 /* GoalCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000001 /* GoalCategory.swift */; };
+		M00000030000000000000001 /* GoalKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000030000000000000001 /* GoalKind.swift */; };
+		M00000040000000000000001 /* YearlyGoal.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000040000000000000001 /* YearlyGoal.swift */; };
+		M00000050000000000000001 /* GoalBackup.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000050000000000000001 /* GoalBackup.swift */; };
+		M00000060000000000000001 /* YearHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000060000000000000001 /* YearHelpers.swift */; };
+		M00000070000000000000001 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000070000000000000001 /* AppTheme.swift */; };
+		M00000080000000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000080000000000000001 /* ContentView.swift */; };
+		M00000090000000000000001 /* YearProgressCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000090000000000000001 /* YearProgressCard.swift */; };
+		M00000100000000000000001 /* GoalRowCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000100000000000000001 /* GoalRowCard.swift */; };
+		M00000110000000000000001 /* EmptyYearView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000110000000000000001 /* EmptyYearView.swift */; };
+		M00000120000000000000001 /* GoalEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000120000000000000001 /* GoalEditorSheet.swift */; };
+		M00000130000000000000001 /* YearPickerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000130000000000000001 /* YearPickerSheet.swift */; };
+		M00000140000000000000001 /* SettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000140000000000000001 /* SettingsSheet.swift */; };
+		M00000150000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F00000150000000000000001 /* Assets.xcassets */; };
+		M00000160000000000000001 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F00000160000000000000001 /* Localizable.xcstrings */; };
+		M00000180000000000000001 /* OnyearLogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000180000000000000001 /* OnyearLogoView.swift */; };
+		M00000190000000000000001 /* AppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000190000000000000001 /* AppLanguage.swift */; };
+		M00000200000000000000001 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000200000000000000001 /* OnboardingView.swift */; };
+		M00000210000000000000001 /* GoalReminderRepeat.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000210000000000000001 /* GoalReminderRepeat.swift */; };
+		M00000220000000000000001 /* ReminderManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000220000000000000001 /* ReminderManager.swift */; };
+		M00000230000000000000001 /* MacContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000230000000000000001 /* MacContentView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,6 +66,7 @@
 /* Begin PBXFileReference section */
 		A00000010000000000000001 /* YearlyGoals.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YearlyGoals.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A00000020000000000000001 /* YearlyGoalsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = YearlyGoalsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000030000000000000001 /* Onyear.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Onyear.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F00000010000000000000001 /* YearlyGoalsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YearlyGoalsApp.swift; sourceTree = "<group>"; };
 		F00000020000000000000001 /* GoalCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalCategory.swift; sourceTree = "<group>"; };
 		F00000030000000000000001 /* GoalKind.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalKind.swift; sourceTree = "<group>"; };
@@ -66,6 +89,8 @@
 		F00000200000000000000001 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		F00000210000000000000001 /* GoalReminderRepeat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalReminderRepeat.swift; sourceTree = "<group>"; };
 		F00000220000000000000001 /* ReminderManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderManager.swift; sourceTree = "<group>"; };
+		F00000230000000000000001 /* MacContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacContentView.swift; sourceTree = "<group>"; };
+		F00000240000000000000001 /* OnyearMac.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = OnyearMac.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -77,6 +102,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		E00000020000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E00000030000000000000001 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -99,6 +131,7 @@
 			isa = PBXGroup;
 			children = (
 				F00000010000000000000001 /* YearlyGoalsApp.swift */,
+				F00000240000000000000001 /* OnyearMac.entitlements */,
 				G00000030000000000000001 /* Models */,
 				G00000040000000000000001 /* Helpers */,
 				G00000050000000000000001 /* Views */,
@@ -135,6 +168,7 @@
 			isa = PBXGroup;
 			children = (
 				F00000080000000000000001 /* ContentView.swift */,
+				F00000230000000000000001 /* MacContentView.swift */,
 				F00000090000000000000001 /* YearProgressCard.swift */,
 				F00000100000000000000001 /* GoalRowCard.swift */,
 				F00000110000000000000001 /* EmptyYearView.swift */,
@@ -168,6 +202,7 @@
 			children = (
 				A00000010000000000000001 /* YearlyGoals.app */,
 				A00000020000000000000001 /* YearlyGoalsTests.xctest */,
+				A00000030000000000000001 /* Onyear.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -210,6 +245,23 @@
 			productReference = A00000020000000000000001 /* YearlyGoalsTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		T00000030000000000000001 /* OnyearMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000040000000000000001 /* Build configuration list for PBXNativeTarget "OnyearMac" */;
+			buildPhases = (
+				S00000030000000000000001 /* Sources */,
+				E00000030000000000000001 /* Frameworks */,
+				R00000030000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OnyearMac;
+			productName = Onyear;
+			productReference = A00000030000000000000001 /* Onyear.app */;
+			productType = "com.apple.product-type.application";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -226,6 +278,9 @@
 					T00000020000000000000001 = {
 						CreatedOnToolsVersion = 16.0;
 						TestTargetID = T00000010000000000000001;
+					};
+					T00000030000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
 					};
 				};
 			};
@@ -245,6 +300,7 @@
 			targets = (
 				T00000010000000000000001 /* YearlyGoals */,
 				T00000020000000000000001 /* YearlyGoalsTests */,
+				T00000030000000000000001 /* OnyearMac */,
 			);
 		};
 /* End PBXProject section */
@@ -263,6 +319,15 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		R00000030000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				M00000150000000000000001 /* Assets.xcassets in Resources */,
+				M00000160000000000000001 /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -303,6 +368,33 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		S00000030000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				M00000010000000000000001 /* YearlyGoalsApp.swift in Sources */,
+				M00000020000000000000001 /* GoalCategory.swift in Sources */,
+				M00000030000000000000001 /* GoalKind.swift in Sources */,
+				M00000040000000000000001 /* YearlyGoal.swift in Sources */,
+				M00000050000000000000001 /* GoalBackup.swift in Sources */,
+				M00000060000000000000001 /* YearHelpers.swift in Sources */,
+				M00000070000000000000001 /* AppTheme.swift in Sources */,
+				M00000080000000000000001 /* ContentView.swift in Sources */,
+				M00000230000000000000001 /* MacContentView.swift in Sources */,
+				M00000090000000000000001 /* YearProgressCard.swift in Sources */,
+				M00000100000000000000001 /* GoalRowCard.swift in Sources */,
+				M00000110000000000000001 /* EmptyYearView.swift in Sources */,
+				M00000120000000000000001 /* GoalEditorSheet.swift in Sources */,
+				M00000130000000000000001 /* YearPickerSheet.swift in Sources */,
+				M00000140000000000000001 /* SettingsSheet.swift in Sources */,
+				M00000180000000000000001 /* OnyearLogoView.swift in Sources */,
+				M00000190000000000000001 /* AppLanguage.swift in Sources */,
+				M00000200000000000000001 /* OnboardingView.swift in Sources */,
+				M00000210000000000000001 /* GoalReminderRepeat.swift in Sources */,
+				M00000220000000000000001 /* ReminderManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -329,6 +421,7 @@
 				GCC_OPTIMIZATION_LEVEL = 0;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -350,6 +443,7 @@
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
@@ -368,6 +462,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Onyear;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -400,6 +495,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Onyear;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -458,6 +554,70 @@
 			};
 			name = Release;
 		};
+		X00000070000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = YearlyGoals/OnyearMac.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = UVH3N4DN2U;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Onyear;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tolgaboroglu.onyear;
+				PRODUCT_NAME = Onyear;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		X00000080000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = YearlyGoals/OnyearMac.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = UVH3N4DN2U;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Onyear;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tolgaboroglu.onyear;
+				PRODUCT_NAME = Onyear;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -484,6 +644,15 @@
 			buildConfigurations = (
 				X00000050000000000000001 /* Debug */,
 				X00000060000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C00000040000000000000001 /* Build configuration list for PBXNativeTarget "OnyearMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				X00000070000000000000001 /* Debug */,
+				X00000080000000000000001 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

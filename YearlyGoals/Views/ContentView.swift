@@ -17,6 +17,7 @@ enum GoalStatusFilter: String, CaseIterable, Identifiable {
     }
 }
 
+#if os(iOS)
 struct ContentView: View {
     @Environment(\.modelContext) private var modelContext
     @Query(sort: [SortDescriptor(\YearlyGoal.sortOrder), SortDescriptor(\YearlyGoal.createdAt)])
@@ -415,3 +416,4 @@ struct ContentView: View {
         ReminderManager.cancelReminder(for: goalID)
     }
 }
+#endif
